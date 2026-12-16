@@ -22,7 +22,7 @@ An AI desktop companion that floats on my screen, answers questions, helps me st
 
 ### Why my repos look empty
 
-My code lives in private repositories while UniConnect is in development. The snake below is eating my real contribution graph, so that's where the work shows.
+My code lives in private repositories while UniConnect and Byte is in development. This is my contribution graph, so that's where the work shows.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fuad-abdulwahab/fuad-abdulwahab/output/snake-dark.svg" />
