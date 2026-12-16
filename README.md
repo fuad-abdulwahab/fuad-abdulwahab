@@ -4,13 +4,17 @@ I'm the founder of [UniConnect](https://myuniconnect.app), an app where verified
 
 ### What I'm building
 
-**UniConnect** · [myuniconnect.app](https://myuniconnect.app) ·
-Student web app, Android and iOS builds, an admin dashboard, and a business portal for local businesses. Only students with a verified school email can join.
-React · TypeScript · Capacitor · Flask · PostgreSQL · Clerk · Stripe
+**UniConnect** · [myuniconnect.app](https://myuniconnect.app)<br>
+Student web app, Android and iOS builds, an admin dashboard, and a business portal for local businesses. Only students with a verified school email can join.<br>
+<sub>React · TypeScript · Capacitor · Flask · PostgreSQL · Clerk · Stripe</sub>
 
-**Byte** · In-development ·
-An AI desktop companion that floats on my screen, answers questions, helps me study, and does things on my computer when I ask.
-Electron · React · TypeScript · Claude API
+**Byte** · In development<br>
+An AI desktop companion that floats on my screen, answers questions, helps me study, and does things on my computer when I ask.<br>
+<sub>Electron · React · TypeScript · Claude API</sub>
+
+### Tools I build with
+
+<img src="https://skillicons.dev/icons?i=ts,react,py,flask,postgres,vite,electron,cloudflare,figma,git&perline=10" alt="TypeScript, React, Python, Flask, PostgreSQL, Vite, Electron, Cloudflare, Figma, Git" />
 
 ### Recently
 
@@ -18,7 +22,13 @@ Electron · React · TypeScript · Claude API
 
 ### Why my repos look empty
 
-My code lives in private repositories while UniConnect is in development. The contribution graph below shows the work.
+My code lives in private repositories while UniConnect is in development. The snake below is eating my real contribution graph, so that's where the work shows.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fuad-abdulwahab/fuad-abdulwahab/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fuad-abdulwahab/fuad-abdulwahab/output/snake.svg" />
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/fuad-abdulwahab/fuad-abdulwahab/output/snake.svg" />
+</picture>
 
 ### Find me
 
