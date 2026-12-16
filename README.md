@@ -1,6 +1,6 @@
 ## Hi, I'm Fu'ad
 
-I'm the founder of [UniConnect](https://myuniconnect.app), an app where verified college students make friends and find study partners on their own campus. I'm also a Computer Science student at Lone Star College–University Park in Houston.
+I'm the founder of [UniConnect](https://myuniconnect.app), an app where verified college students make friends and find study partners on their own campus. I'm also a Computer Science student at Lone Star College in Houston.
 
 ### What I'm building
 
