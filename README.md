@@ -22,7 +22,7 @@ An AI desktop companion that floats on my screen, answers questions, helps me st
 
 ### Why my repos look empty
 
-My code lives in private repositories while UniConnect and Byte is in development. This is my contribution graph, so that's where the work shows.
+My code lives in private repositories while UniConnect and Byte are in development. This is my contribution graph, so that's where the work shows.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fuad-abdulwahab/fuad-abdulwahab/output/snake-dark.svg" />
@@ -32,4 +32,6 @@ My code lives in private repositories while UniConnect and Byte is in developmen
 
 ### Find me
 
-[fuadabdulwahab.com](https://fuadabdulwahab.com) · [LinkedIn](https://www.linkedin.com/in/fu-ad-abdulwahab-414a42391) · [fuadabdulwahab28@gmail.com](mailto:fuadabdulwahab28@gmail.com)
+<a href="https://fuadabdulwahab.com"><img src="https://raw.githubusercontent.com/fuad-abdulwahab/fuad-abdulwahab/main/icons/website.svg" width="48" height="48" alt="My website, fuadabdulwahab.com" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/fu-ad-abdulwahab-414a42391"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:fuadabdulwahab28@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Email me" /></a>
