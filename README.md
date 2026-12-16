@@ -4,11 +4,11 @@ I'm the founder of [UniConnect](https://myuniconnect.app), an app where verified
 
 ### What I'm building
 
-**UniConnect** · [myuniconnect.app](https://myuniconnect.app)
+**UniConnect** · [myuniconnect.app](https://myuniconnect.app) ·
 Student web app, Android and iOS builds, an admin dashboard, and a business portal for local businesses. Only students with a verified school email can join.
 React · TypeScript · Capacitor · Flask · PostgreSQL · Clerk · Stripe
 
-**Byte** · In-development
+**Byte** · In-development ·
 An AI desktop companion that floats on my screen, answers questions, helps me study, and does things on my computer when I ask.
 Electron · React · TypeScript · Claude API
 
